@@ -31,7 +31,7 @@
     "nombre": "OPTICO DELANTERO IZQUIERDO",
     "vehiculo": "CITROEN C-ELYSSE 2015-2016",
     "categoria": "Focos",
-    "precio": "$350000",
+    "precio": "$400000",
     "foto": "imagenes/optico-delantero-izquierdo-1793891550419.jpg"
   },
   {
@@ -59,7 +59,7 @@
     "nombre": "OPTICO DELANTERO IZQUIERDO",
     "vehiculo": "MAZDA CX5 2013-2015",
     "categoria": "Focos",
-    "precio": "$600000",
+    "precio": "$650000",
     "foto": "imagenes/optico-delantero-izquierdo-1793892313627.jpg"
   },
   {
@@ -136,14 +136,14 @@
     "nombre": "FOCO UNIVERSAL LED",
     "vehiculo": "UNIVERSAL 36 LUCES",
     "categoria": "Iluminación",
-    "precio": "$11300",
+    "precio": "$35990",
     "foto": "imagenes/foco-universal-led-1793899958393.jpg"
   },
   {
     "nombre": "TAPA NEBLINERO",
     "vehiculo": "NISSAN XTRAIL 2014-2016",
     "categoria": "Accesorios",
-    "precio": "$39900",
+    "precio": "$49472",
     "foto": "imagenes/tapa-neblinero-1793900081081.jpg"
   },
   {
@@ -157,14 +157,14 @@
     "nombre": "TAPA NEBLINERO",
     "vehiculo": "TOYOTA YARIS 2018-2020",
     "categoria": "Accesorios",
-    "precio": "$54990",
+    "precio": "$59925",
     "foto": "imagenes/tapa-neblinero-1793900381679.jpg"
   },
   {
     "nombre": "ALARMA RETROCESO",
     "vehiculo": "LUZ AMBAR 10-80V 102DB",
     "categoria": "Iluminación",
-    "precio": "$15800",
+    "precio": "$25800",
     "foto": "imagenes/alarma-retroceso-1793900495979.jpg"
   },
   {
@@ -185,7 +185,7 @@
     "nombre": "MASCARA",
     "vehiculo": "SAMSUNG SM3 2015",
     "categoria": "Accesorios",
-    "precio": "$51900",
+    "precio": "$53990",
     "foto": "imagenes/mascara-1793902300858.jpg"
   },
   {
@@ -409,14 +409,14 @@
     "nombre": "RESORTE DE PERTIGA",
     "vehiculo": "MINERA",
     "categoria": "Accesorios",
-    "precio": "$13400",
+    "precio": "$18900",
     "foto": "imagenes/resorte-de-pertiga-1793976507753.jpg"
   },
   {
     "nombre": "NEBLINERO LED",
     "vehiculo": "FOG ANGEL EYES",
     "categoria": "Focos",
-    "precio": "$23900",
+    "precio": "$29900",
     "foto": "imagenes/neblinero-led-1793976640806.jpg"
   },
   {
@@ -656,5 +656,12 @@
     "categoria": "Accesorios",
     "precio": "$7500",
     "foto": "imagenes/plumilla-universal-20-1793979646210.webp"
+  },
+  {
+    "nombre": "SET AMPOLLETAS LED H7",
+    "vehiculo": "LUHUIDA GOOD CAR LIGHT T11",
+    "categoria": "Electricidad Automotriz",
+    "precio": "$44990",
+    "foto": "imagenes/set-ampolletas-led-h7-1796319993575.jpg"
   }
 ]
