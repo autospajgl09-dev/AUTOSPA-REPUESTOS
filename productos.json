@@ -31,7 +31,7 @@
     "nombre": "OPTICO DELANTERO IZQUIERDO",
     "vehiculo": "CITROEN C-ELYSSE 2015-2016",
     "categoria": "Focos",
-    "precio": "$400000",
+    "precio": "$350000",
     "foto": "imagenes/optico-delantero-izquierdo-1793891550419.jpg"
   },
   {
@@ -59,7 +59,7 @@
     "nombre": "OPTICO DELANTERO IZQUIERDO",
     "vehiculo": "MAZDA CX5 2013-2015",
     "categoria": "Focos",
-    "precio": "$650000",
+    "precio": "$600000",
     "foto": "imagenes/optico-delantero-izquierdo-1793892313627.jpg"
   },
   {
@@ -143,7 +143,7 @@
     "nombre": "TAPA NEBLINERO",
     "vehiculo": "NISSAN XTRAIL 2014-2016",
     "categoria": "Accesorios",
-    "precio": "$49472",
+    "precio": "$39900",
     "foto": "imagenes/tapa-neblinero-1793900081081.jpg"
   },
   {
@@ -157,14 +157,14 @@
     "nombre": "TAPA NEBLINERO",
     "vehiculo": "TOYOTA YARIS 2018-2020",
     "categoria": "Accesorios",
-    "precio": "$59925",
+    "precio": "$54990",
     "foto": "imagenes/tapa-neblinero-1793900381679.jpg"
   },
   {
     "nombre": "ALARMA RETROCESO",
     "vehiculo": "LUZ AMBAR 10-80V 102DB",
     "categoria": "Iluminación",
-    "precio": "$25800",
+    "precio": "$15800",
     "foto": "imagenes/alarma-retroceso-1793900495979.jpg"
   },
   {
@@ -185,7 +185,7 @@
     "nombre": "MASCARA",
     "vehiculo": "SAMSUNG SM3 2015",
     "categoria": "Accesorios",
-    "precio": "$53990",
+    "precio": "$51900",
     "foto": "imagenes/mascara-1793902300858.jpg"
   },
   {
