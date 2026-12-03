@@ -670,5 +670,12 @@
     "categoria": "Electricidad Automotriz",
     "precio": "$29900",
     "foto": "imagenes/set-ampolletas-led-h7-1796320128437.jpg"
+  },
+  {
+    "nombre": "SET AMPOLLETAS LED H4",
+    "vehiculo": "BRM T7 BASE CHICA",
+    "categoria": "Electricidad Automotriz",
+    "precio": "$32029",
+    "foto": "imagenes/set-ampolletas-led-h4-1796320177474.jpg"
   }
 ]
