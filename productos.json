@@ -684,5 +684,12 @@
     "categoria": "Electricidad Automotriz",
     "precio": "$38990",
     "foto": "imagenes/set-ampolletas-led-h11-1796321292817.jpg"
+  },
+  {
+    "nombre": "SET AMPOLLETA LED H4",
+    "vehiculo": "BRM K12",
+    "categoria": "Electricidad Automotriz",
+    "precio": "$44990",
+    "foto": "imagenes/set-ampolleta-led-h4-1796330053394.jpg"
   }
 ]
