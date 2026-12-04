@@ -747,5 +747,12 @@
     "categoria": "Electricidad Automotriz",
     "precio": "$27900",
     "foto": "imagenes/set-ampolletas-led-h7-1796411324389.jpg"
+  },
+  {
+    "nombre": "SET AMPOLLETAS LED H27",
+    "vehiculo": "BRM T4 880 881",
+    "categoria": "Electricidad Automotriz",
+    "precio": "$28900",
+    "foto": "imagenes/set-ampolletas-led-h27-1796411401943.jpg"
   }
 ]
