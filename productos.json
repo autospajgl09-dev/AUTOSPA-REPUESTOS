@@ -866,5 +866,12 @@
     "categoria": "Electricidad Automotriz",
     "precio": "$25000",
     "foto": "imagenes/set-ampolletas-led-bivolt-9006-1796413061966.jpg"
+  },
+  {
+    "nombre": "SET AMPOLLETAS LED CREE H1",
+    "vehiculo": "BRM C6",
+    "categoria": "Electricidad Automotriz",
+    "precio": "$19573",
+    "foto": "imagenes/set-ampolletas-led-cree-h1-1796413138938.jpg"
   }
 ]
