@@ -796,5 +796,12 @@
     "categoria": "Electricidad Automotriz",
     "precio": "$26274",
     "foto": "imagenes/set-ampolletas-led-h11-h8-h9-1796412152297.jpg"
+  },
+  {
+    "nombre": "SET AMPOLLETAS LED CREE H13",
+    "vehiculo": "BRM C6",
+    "categoria": "Electricidad Automotriz",
+    "precio": "$27513",
+    "foto": "imagenes/set-ampolletas-led-cree-h13-1796412229304.jpg"
   }
 ]
