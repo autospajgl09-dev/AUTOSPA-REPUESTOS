@@ -873,5 +873,12 @@
     "categoria": "Electricidad Automotriz",
     "precio": "$19573",
     "foto": "imagenes/set-ampolletas-led-cree-h1-1796413138938.jpg"
+  },
+  {
+    "nombre": "AMPOLLETA HID D1R BALLAT",
+    "vehiculo": "BRM XENON",
+    "categoria": "Electricidad Automotriz",
+    "precio": "$36590",
+    "foto": "imagenes/ampolleta-hid-d1r-ballat-1796413228152.jpg"
   }
 ]
