@@ -712,5 +712,12 @@
     "categoria": "Electricidad Automotriz",
     "precio": "$29900",
     "foto": "imagenes/set-ampolletas-led-9004-1796410904707.jpg"
+  },
+  {
+    "nombre": "SET AMPOLLETAS LED 9007",
+    "vehiculo": "BRM T4",
+    "categoria": "Electricidad Automotriz",
+    "precio": "$29900",
+    "foto": "imagenes/set-ampolletas-led-9007-1796410983394.jpg"
   }
 ]
