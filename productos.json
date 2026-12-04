@@ -880,5 +880,12 @@
     "categoria": "Electricidad Automotriz",
     "precio": "$36590",
     "foto": "imagenes/ampolleta-hid-d1r-ballat-1796413228152.jpg"
+  },
+  {
+    "nombre": "AMPOLLETA HID D2K",
+    "vehiculo": "BRM XENON SERIE D",
+    "categoria": "Electricidad Automotriz",
+    "precio": "$19554",
+    "foto": "imagenes/ampolleta-hid-d2k-1796413287131.jpg"
   }
 ]
