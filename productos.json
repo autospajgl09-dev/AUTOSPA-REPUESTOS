@@ -831,5 +831,12 @@
     "categoria": "Electricidad Automotriz",
     "precio": "$25000",
     "foto": "imagenes/set-ampolletas-led-cree-h3-1796412587915.jpg"
+  },
+  {
+    "nombre": "SET AMPOLLETAS LED CREE H4",
+    "vehiculo": "BRM C6",
+    "categoria": "Electricidad Automotriz",
+    "precio": "$19573",
+    "foto": "imagenes/set-ampolletas-led-cree-h4-1796412653969.jpg"
   }
 ]
