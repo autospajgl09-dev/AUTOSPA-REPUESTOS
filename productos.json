@@ -761,5 +761,12 @@
     "categoria": "Electricidad Automotriz",
     "precio": "$28900",
     "foto": "imagenes/set-ampolletas-led-h8-1796411474440.jpg"
+  },
+  {
+    "nombre": "SET AMPOLLETAS LED H4",
+    "vehiculo": "BRM T4",
+    "categoria": "Electricidad Automotriz",
+    "precio": "$29900",
+    "foto": "imagenes/set-ampolletas-led-h4-1796411718257.jpg"
   }
 ]
