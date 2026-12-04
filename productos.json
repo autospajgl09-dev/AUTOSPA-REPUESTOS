@@ -852,5 +852,12 @@
     "categoria": "Electricidad Automotriz",
     "precio": "$27513",
     "foto": "imagenes/set-ampolletas-led-bivolt-9004-9007-1796412794138.jpg"
+  },
+  {
+    "nombre": "SET AMPOLLETAS LED BIVOLT 9005",
+    "vehiculo": "BRM C6",
+    "categoria": "Electricidad Automotriz",
+    "precio": "$25000",
+    "foto": "imagenes/set-ampolletas-led-bivolt-9005-1796412870509.jpg"
   }
 ]
