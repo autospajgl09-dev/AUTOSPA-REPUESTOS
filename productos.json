@@ -789,5 +789,12 @@
     "categoria": "Electricidad Automotriz",
     "precio": "$28900",
     "foto": "imagenes/set-ampolletas-led-9006-1796411958136.jpg"
+  },
+  {
+    "nombre": "SET AMPOLLETAS LED H11 H8 H9",
+    "vehiculo": "BRM C6",
+    "categoria": "Electricidad Automotriz",
+    "precio": "$26274",
+    "foto": "imagenes/set-ampolletas-led-h11-h8-h9-1796412152297.jpg"
   }
 ]
